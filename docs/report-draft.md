@@ -8,6 +8,10 @@ Hüseyin Can Polat · Project 2 (Banking) · GitHub: https://github.com/huseyinc
 
 The system manages the account operations of a small bank. There is no main method; everything is exercised by JUnit tests.
 
+![UML class diagram](uml.png)
+
+The same diagram as editable text (Mermaid):
+
 ```mermaid
 classDiagram
     class Bank {
